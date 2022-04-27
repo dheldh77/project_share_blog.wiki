@@ -1,5 +1,5 @@
 ### 00. Ground Rule
-* [README](https://github.com/dheldh77/project_share_blog/blob/develop/wiki/groundRule.md)
+* [GroundRule](https://github.com/dheldh77/project_share_blog/blob/develop/wiki/groundRule.md)
 * [Deploy](https://github.com/dheldh77/project_share_blog/blob/develop/wiki/deploy.md)
 
 ### 01. Design Requirements
