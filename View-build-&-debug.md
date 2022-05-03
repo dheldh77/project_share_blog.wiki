@@ -55,3 +55,20 @@ npm run build
 ```
 
 무중단 배포를 위해서는 `build.gradle` 안에 script를 작성해서 `npm run build`를 실행시키도록 작성하면 됩니다. 순서는 `npm run build` 다음에 Springboot가 실행되어야 합니다.
+
+### 🚨  개발 도중 CORS 문제 발생 시 `vue.config.js` 파일 `devServer` 수정 필요
+
+```javascript
+// vue.config.js
+const { defineConfig } = require('@vue/cli-service')
+module.exports = defineConfig({
+  transpileDependencies: true,
+  // npm run build 타겟 디렉토리
+  outputDir: '../resources/static',
+
+  // npm run serve 개발 진행시에 포트가 다르기때문에 프록시 설정
+  devServer: {
+    proxy: 'http://localhost:8080'
+  }
+})
+```
