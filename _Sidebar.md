@@ -7,3 +7,4 @@
 
 ### FRONT-END
 * [View build & debug](https://github.com/dheldh77/project_share_blog/wiki/View-build-&-debug)
+* [Automating npm run build with gradle](https://github.com/dheldh77/project_share_blog/wiki/Automating-npm-run-build-with-gradle)
