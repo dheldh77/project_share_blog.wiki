@@ -19,8 +19,8 @@ Open the desired port:
 
 `sudo ufw allow 9042/tcp`
 
-
-You can then start a new bash inside the newly created container.
+## Executing cqlsh or bash inside the Cassandra container
+You can start a new bash inside the newly created container.
 
 `docker exec -it cassandra-docker bash`
 
@@ -33,6 +33,8 @@ Or run cqlsh directly using:
 You may have to input the username and password, both `cassandra` by default:
 
 `cqlsh -u cassandra -p cassandra`
+
+## CQLSH
 
 To list all keyspaces available, use `describe keyspaces`. 
 
