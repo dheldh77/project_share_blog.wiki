@@ -7,7 +7,7 @@ You should see docker when you type `docker images`.
 
 Create and start a new cassandra container (`cassandra-docker` is the name of the container):
 
-`docker run -d --name cassandra-docker -p 9842:9842 cassandra`
+`docker run -d --name cassandra-docker -p 9042:9042 cassandra`
 
 You can then start a new bash inside the newly created container.
 
