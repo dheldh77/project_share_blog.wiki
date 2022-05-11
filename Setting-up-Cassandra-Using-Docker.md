@@ -9,6 +9,17 @@ Create and start a new cassandra container (`cassandra-docker` is the name of th
 
 `docker run -d --name cassandra-docker -p 9042:9042 cassandra`
 
+Cassandra's IP will take on the host IP by default. You can locally test the connection using `nc`.
+
+`nc -zv 127.0.0.1 9042`
+
+If you're trying to connect from an external server, make sure that the port 9042 is open. You can achieve this using the Uncomplicated Firewall, `ufw`. If it is not enabled, enable it first. You can check the ports open to public using, `sudo ufw status`.
+
+Open the desired port:
+
+`sudo ufw allow 9042/tcp`
+
+
 You can then start a new bash inside the newly created container.
 
 `docker exec -it cassandra-docker bash`
