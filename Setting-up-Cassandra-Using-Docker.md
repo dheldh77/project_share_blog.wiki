@@ -45,6 +45,23 @@ Let's create a new keyspace:
 Type `use shareblog` to use the newly created keyspace.
 
 ## How to set up `application.yml'
+```yaml
+spring:
+  data:
+    cassandra:
+      keyspace-name: shareblog
+      port: 9042
+      contact-points: 127.0.0.1      # server IP
+      local-datacenter: datacenter1  # datacenter1 by default, or check with 'select data_center from system.local;'
+      username: cassandra
+      password: Cassandra
+
+      # use this to automatically create cassandra tables based on the entity classes 
+      # (not to be used in production)
+#      schema-action: CREATE_IF_NOT_EXISTS   
+```
+
+
 https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html
 
 
