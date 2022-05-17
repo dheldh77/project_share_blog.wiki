@@ -61,8 +61,9 @@ spring:
 #      schema-action: CREATE_IF_NOT_EXISTS   
 ```
 
-
-https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html
+### References
+* https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html
+* https://dzone.com/articles/getting-started-with-spring-data-cassandra
 
 
 
